@@ -65,3 +65,7 @@ docs/_build/
 
 # PyBuilder
 target/
+
+# Build artifacts
+.pnpm-store
+dist
